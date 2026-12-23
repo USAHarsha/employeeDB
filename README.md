@@ -1,13 +1,48 @@
-AP CSP Create Task: Employee Database System
+AP CSP Performance Task: Employee Database Management System
 
-A terminal-driven Employee Database Management System written in Python, designed to satisfy the procedural and data abstraction requirements of the AP Computer Science Principles Create Performance Task.
+A simple, interactive Python application that allows users to manage employee records through a command-line interface.
 
-Technical Implementations
-  Complex Data Abstraction**: Manages employee records as structured data rows using a Python list of dictionaries (`List[Dict[str, str]]`).
-  Complete Record Lifecycle (CRUD): Features isolated procedures to seamlessly create, read, update, and delete active personnel entries in s     system memory.
-Algorithmic Text Traversal**: Implements a case-insensitive string-parsing routine that filters database states to isolate records by partial first or last name matches.
-Modular Control Architecture: Divides user-interface mechanics and data manipulation routines into dedicated functional parameters.
+Features
 
-Tech Stack
-  Language: Python 3
-  Execution Interface: Command Line (CLI / Terminal)
+- Add new employees with ID, name, and department.
+- Update existing employee information.
+- Delete employee records using employee ID.
+- View all stored employee records.
+- Search employees by first or last name.
+- Interactive menu-driven interface.
+
+Technologies Used
+
+- Python 3
+- Functions and Loops
+- Lists and Dictionaries
+- Conditional Statements
+- String Manipulation
+
+How to Run
+
+1. Clone or download the repository.
+2. Navigate to the project folder.
+3. Run the following command:
+
+   ```bash
+   python main.py
+   ```
+
+4. Select an option from the menu to manage employee records.
+
+What I Learned
+
+- Implementing CRUD (Create, Read, Update, Delete) operations.
+- Managing structured data using Python lists and dictionaries.
+- Building interactive command-line applications.
+- Implementing search functionality and updating records.
+- Organizing code into reusable functions.
+
+Future Improvements
+
+- Add persistent data storage using SQLite.
+- Implement employee ID validation to prevent duplicates.
+- Add input validation and error handling.
+- Create a graphical user interface (GUI).
+- Add employee sorting and filtering options.
