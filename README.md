@@ -1,4 +1,4 @@
-AP CSP Performance Task: Employee Database Management System
+AP Computer Science Principles Create Performance Task: Employee Database Management System
 
 A simple, interactive Python application that allows users to manage employee records through a command-line interface.
 
